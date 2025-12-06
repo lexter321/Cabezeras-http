@@ -1,0 +1,13 @@
+Los headers de una web son propiedades que ayudan a que la página funcione correctamente. Estos encabezados pueden ser de tipo request o response, dependiendo de si los envía el cliente o el servidor.
+Dentro de ellos se puede encontrar información como el Content-Type o el MIME type, que sirven para indicar qué tipo de datos se están enviando.
+También están los códigos de respuesta HTTP, que indican el estado de la petición:
+
+1xx: información
+
+2xx: operación correcta
+
+3xx: redirecciones
+
+4xx: errores del lado del cliente
+
+5xx: errores del servidor
